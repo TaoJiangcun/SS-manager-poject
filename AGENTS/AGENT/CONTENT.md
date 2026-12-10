@@ -1,0 +1,3 @@
+- result.java只负责包装结果
+- 以功能分dto
+- 以类别分controller
