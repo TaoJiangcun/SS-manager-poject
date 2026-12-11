@@ -2,7 +2,7 @@ package com.example.java.main.common;
 //让这一部分只负责包装返回结果
 
 @Data
-public class Result {
+public static class Result {
     private String code;
     private String msg;
     private String data;

@@ -1,7 +1,23 @@
 package com.example.java.main.model.dto;
 
 public class LoginDto{
-    String id;
-    String password;
+    private String id;
+    private String password;
+
+    public String getId(){
+        returen id;
+    }
+
+    public void setId(String id){
+        this.id=id;
+    }
+
+    public String getPassword(){
+        return id;
+    }
+
+    public void setPassword(String password){
+        this.password=password;
+    }
 }
 

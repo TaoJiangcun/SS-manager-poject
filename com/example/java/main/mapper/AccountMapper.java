@@ -1,5 +1,8 @@
 package com.example.java.main.mapper;
 
-public class AccountMapper {
-    
+import com.example.java.main.LoginPo;
+
+public interface AccountMapper {
+
+    public LoginPo login(String id);
 }
