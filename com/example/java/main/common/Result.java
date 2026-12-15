@@ -1,26 +1,29 @@
 package com.example.java.main.common;
 //让这一部分只负责包装返回结果
 
+import lombok.Data;
+
+
 @Data
-public static class Result {
+public class Result<T> {
     private String code;
     private String msg;
     private String data;
 
     
-    public static String success(){
+    public  Result success(String data){
         Result<String> result = new Result<>();
         result.setCode(ResponseException.SUCCESS.getCode());
         result.setMsg(ResponseException.SUCCESS.getMsg());
-        result.setData(ResonseException.SUCCESS.getData());
+        result.setData(data);
         return result;
     }
 
-    public static String error(ResponseException res){
+    public  Result error(ResponseException res,String data){
         Result<String> result = new Result<>();
         result.setCode(res.ERROR.getCode());
         result.setMsg(res.ERROR.getMsg());
-        result.setData(res.ERROR.getData());
+        result.setData(data);
         return result;
     }
 

@@ -9,7 +9,7 @@ public class LoginPo{
     }
 
     public String getPasswordHash(){
-        return pasword_hash;
+        return password_hash;
     }
 
     public void srtStatus(int status){

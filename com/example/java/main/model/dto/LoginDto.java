@@ -5,7 +5,7 @@ public class LoginDto{
     private String password;
 
     public String getId(){
-        returen id;
+        return id;
     }
 
     public void setId(String id){
@@ -13,7 +13,7 @@ public class LoginDto{
     }
 
     public String getPassword(){
-        return id;
+        return password;
     }
 
     public void setPassword(String password){

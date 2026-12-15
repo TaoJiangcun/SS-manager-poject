@@ -9,6 +9,8 @@ repositories {
 dependencies {
     compileOnly 'org.projectlombok:lombok:1.18.36'
     annotationProcessor 'org.projectlombok:lombok:1.18.36'
+    implementation 'de.mkammerer:argon2-jvm:2.12'
+    implementation 'org.springframework:spring-web:6.2.14'
 }
 
 sourceSets {
